@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Privacy Policy — AV Incident Entry</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1a1a1a; }
+  h1 { color: #51247A; }
+  h2 { color: #51247A; margin-top: 32px; }
+  code { background: #f5f0fb; padding: 2px 6px; border-radius: 3px; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy — AV Incident Entry</h1>
+<p><em>Last updated: July 2026</em></p>
+
+<p>AV Incident Entry ("the extension") is a Chrome extension built for the University of Queensland's ITS AV Support team to automate the creation of AV incident tickets in the university's ITS Service Desk portal.</p>
+
+<h2>What the extension does</h2>
+<p>The extension injects a control panel into <code>support.staff.uq.edu.au/AgentWeb</code> pages. It reads ticket details either entered manually by the user or imported from a CSV file (exported from the team's Sage View monitoring system), and automatically fills in and submits the corresponding ticket forms on that page.</p>
+
+<h2>What data the extension accesses</h2>
+<ul>
+  <li><strong>Website content:</strong> the extension reads and writes form fields (subject, notes, contact, status, and related fields) on the ITS Service Desk portal page in order to create tickets.</li>
+  <li><strong>Personally identifiable information:</strong> ticket contact names and UQ usernames are entered by the user (or read from an imported CSV) and used to populate the relevant ticket fields.</li>
+</ul>
+
+<h2>Where this data goes</h2>
+<p>All data processed by the extension stays on the user's local device and within the ITS Service Desk portal itself:</p>
+<ul>
+  <li>Ticket templates and in-progress CSV review sessions are saved locally using the browser's <code>chrome.storage.local</code> API, purely so the user's work isn't lost if a tab is closed or the browser restarts.</li>
+  <li>No data is ever transmitted to any server operated by the developer, or to any third party.</li>
+  <li>The extension does not use analytics, tracking, or advertising services of any kind.</li>
+  <li>The extension does not use remote code; all code is bundled in the extension package.</li>
+</ul>
+
+<h2>Data retention and deletion</h2>
+<p>Locally stored templates and review sessions persist until the user deletes them (via the extension's own "Clear" / "Delete template" controls) or uninstalls the extension, at which point Chrome automatically removes all extension-associated local storage.</p>
+
+<h2>Third parties</h2>
+<p>This extension does not sell, share, or transfer any user data to third parties. It does not use data for any purpose unrelated to its single purpose of ticket-creation automation, and does not use data to determine creditworthiness or for lending purposes.</p>
+
+<h2>Contact</h2>
+<p>For questions about this extension or this privacy policy, contact the UQ ITS AV Support team.</p>
+
+</body>
+</html>
